@@ -1,0 +1,251 @@
+product_key,sku,product_name,category_key,seller_key,list_price,unit_cost
+1,MC-FUR-0001,Cedar Armchair,3,1,262.99,165.28
+2,MC-FUR-0002,Coastal Side Table,3,24,534.99,249.73
+3,MC-FUR-0003,Harbour Bench,3,23,232.99,140.72
+4,MC-FUR-0004,Laurentian Bookshelf,3,6,163.99,105.37
+5,MC-FUR-0005,Lakeside Ottoman,3,26,281.99,152.00
+6,MC-FUR-0006,Cedar Bench,3,34,286.99,165.25
+7,MC-FUR-0007,Coastal Desk,3,5,478.99,231.85
+8,MC-FUR-0008,Muskoka Desk,3,29,378.99,185.08
+9,MC-FUR-0009,Cedar Desk,3,6,304.99,178.90
+10,MC-FUR-0010,Granite Desk,3,30,501.99,230.62
+11,MC-FUR-0011,Maple Bench,3,17,151.99,89.95
+12,MC-FUR-0012,Aurora Bench,3,1,194.99,106.66
+13,MC-FUR-0013,Maple Dresser,3,39,170.99,102.39
+14,MC-FUR-0014,Birch Ottoman,3,7,217.99,100.88
+15,MC-FUR-0015,Muskoka Bookshelf,3,24,139.99,86.38
+16,MC-FUR-0016,Laurentian Side Table,3,8,345.99,221.79
+17,MC-FUR-0017,Maple Side Table,3,38,234.99,132.29
+18,MC-FUR-0018,Laurentian Armchair,3,30,133.99,60.50
+19,MC-FUR-0019,Coastal Bench,3,33,164.99,77.82
+20,MC-FUR-0020,Birch Side Table,3,18,298.99,149.58
+21,MC-FUR-0021,Maple Bookshelf,3,19,378.99,178.82
+22,MC-FUR-0022,Coastal Dresser,3,26,638.99,301.16
+23,MC-FUR-0023,Birch Bookshelf,3,32,964.99,527.10
+24,MC-FUR-0024,Cedar Coffee Table,3,34,312.99,183.67
+25,MC-FUR-0025,Harbour Side Table,3,1,166.99,82.76
+26,MC-FUR-0026,Muskoka Dresser,3,27,99.99,51.76
+27,MC-FUR-0027,Granite Bookshelf,3,5,292.99,168.55
+28,MC-FUR-0028,Granite Ottoman,3,12,179.99,113.59
+29,MC-FUR-0029,Prairie Ottoman,3,34,215.99,108.13
+30,MC-FUR-0030,Granite Dresser,3,11,196.99,117.70
+31,MC-FUR-0031,Harbour Armchair,3,32,243.99,112.88
+32,MC-FUR-0032,Aurora Dresser,3,19,419.99,252.75
+33,MC-FUR-0033,Maple Coffee Table,3,10,278.99,174.49
+34,MC-FUR-0034,Prairie Desk,3,14,241.99,117.07
+35,MC-FUR-0035,Coastal Bookshelf,3,22,162.99,100.95
+36,MC-FUR-0036,Northern Side Table,3,31,121.99,74.92
+37,MC-FUR-0037,Harbour Ottoman,3,25,208.99,110.79
+38,MC-FUR-0038,Maple Armchair,3,38,253.99,120.67
+39,MC-FUR-0039,Lakeside Desk,3,35,575.99,351.76
+40,MC-FUR-0040,Harbour Coffee Table,3,31,275.99,162.26
+41,MC-KIT-0001,Muskoka Knife Set,4,31,24.99,14.98
+42,MC-KIT-0002,Harbour Utensil Crock,4,34,33.99,18.08
+43,MC-KIT-0003,Lakeside Mixing Bowls,4,28,46.99,29.65
+44,MC-KIT-0004,Muskoka Kettle,4,33,42.99,22.65
+45,MC-KIT-0005,Granite Bakeware Set,4,34,36.99,22.78
+46,MC-KIT-0006,Muskoka Utensil Crock,4,18,39.99,21.48
+47,MC-KIT-0007,Prairie Cutting Board,4,2,36.99,19.81
+48,MC-KIT-0008,Muskoka Bakeware Set,4,19,44.99,25.05
+49,MC-KIT-0009,Muskoka Pour-Over Set,4,9,80.99,44.18
+50,MC-KIT-0010,Lakeside Dutch Oven,4,5,12.99,6.46
+51,MC-KIT-0011,Aurora Pour-Over Set,4,5,37.99,18.62
+52,MC-KIT-0012,Cedar Knife Set,4,28,44.99,24.82
+53,MC-KIT-0013,Birch Kettle,4,21,47.99,25.44
+54,MC-KIT-0014,Aurora Knife Set,4,22,35.99,16.69
+55,MC-KIT-0015,Maple Mixing Bowls,4,30,18.99,11.89
+56,MC-KIT-0016,Prairie Mixing Bowls,4,22,48.99,30.70
+57,MC-KIT-0017,Granite Kettle,4,26,90.99,57.55
+58,MC-KIT-0018,Maple Bakeware Set,4,4,20.99,10.88
+59,MC-KIT-0019,Cedar Mixing Bowls,4,35,61.99,35.10
+60,MC-KIT-0020,Laurentian Kettle,4,18,35.99,17.82
+61,MC-KIT-0021,Northern Knife Set,4,7,40.99,21.14
+62,MC-KIT-0022,Cedar Pour-Over Set,4,33,25.99,15.16
+63,MC-KIT-0023,Lakeside Knife Set,4,30,35.99,16.93
+64,MC-KIT-0024,Laurentian Utensil Crock,4,3,74.99,37.31
+65,MC-KIT-0025,Aurora Utensil Crock,4,8,54.99,32.77
+66,MC-KIT-0026,Northern Cutting Board,4,1,91.99,53.09
+67,MC-KIT-0027,Maple Dutch Oven,4,11,70.99,41.68
+68,MC-KIT-0028,Prairie Bakeware Set,4,4,50.99,31.54
+69,MC-KIT-0029,Coastal Mixing Bowls,4,29,91.99,57.07
+70,MC-KIT-0030,Cedar Dutch Oven,4,21,50.99,23.60
+71,MC-KIT-0031,Prairie Dutch Oven,4,40,60.99,34.30
+72,MC-KIT-0032,Harbour Pour-Over Set,4,30,36.99,21.21
+73,MC-KIT-0033,Birch Utensil Crock,4,25,42.99,21.67
+74,MC-KIT-0034,Harbour Mixing Bowls,4,21,30.99,16.72
+75,MC-KIT-0035,Aurora Mixing Bowls,4,3,65.99,30.54
+76,MC-KIT-0036,Laurentian Dutch Oven,4,3,24.99,12.34
+77,MC-KIT-0037,Maple Cutting Board,4,25,59.99,33.24
+78,MC-KIT-0038,Cedar Utensil Crock,4,1,38.99,22.41
+79,MC-KIT-0039,Aurora Kettle,4,2,70.99,32.14
+80,MC-KIT-0040,Laurentian Mixing Bowls,4,9,58.99,29.88
+81,MC-KIT-0041,Granite Utensil Crock,4,36,94.99,43.67
+82,MC-KIT-0042,Harbour Bakeware Set,4,19,57.99,36.32
+83,MC-KIT-0043,Harbour Cutting Board,4,29,20.99,10.07
+84,MC-KIT-0044,Granite Cutting Board,4,17,40.99,21.42
+85,MC-KIT-0045,Birch Pour-Over Set,4,7,24.99,15.63
+86,MC-KIT-0046,Granite Knife Set,4,15,32.99,17.56
+87,MC-KIT-0047,Cedar Bakeware Set,4,4,82.99,42.56
+88,MC-KIT-0048,Prairie Kettle,4,31,55.99,36.26
+89,MC-KIT-0049,Aurora Bakeware Set,4,8,30.99,17.33
+90,MC-KIT-0050,Coastal Cutting Board,4,16,26.99,13.09
+91,MC-DEC-0001,Cedar Vase,2,10,49.99,24.94
+92,MC-DEC-0002,Aurora Vase,2,17,61.99,34.92
+93,MC-DEC-0003,Aurora Area Rug,2,3,46.99,26.13
+94,MC-DEC-0004,Cedar Candle Set,2,32,43.99,27.27
+95,MC-DEC-0005,Granite Candle Set,2,26,33.99,20.86
+96,MC-DEC-0006,Coastal Area Rug,2,4,57.99,27.17
+97,MC-DEC-0007,Granite Picture Frame,2,9,32.99,21.15
+98,MC-DEC-0008,Coastal Throw Pillow,2,23,64.99,39.22
+99,MC-DEC-0009,Maple Candle Set,2,22,77.99,46.14
+100,MC-DEC-0010,Prairie Vase,2,33,56.99,31.46
+101,MC-DEC-0011,Granite Wall Art,2,11,41.99,22.37
+102,MC-DEC-0012,Cedar Planter,2,37,58.99,32.52
+103,MC-DEC-0013,Granite Area Rug,2,18,41.99,26.59
+104,MC-DEC-0014,Granite Wall Mirror,2,33,72.99,43.89
+105,MC-DEC-0015,Laurentian Wall Art,2,10,20.99,10.10
+106,MC-DEC-0016,Harbour Planter,2,2,40.99,21.42
+107,MC-DEC-0017,Harbour Throw Pillow,2,3,19.99,10.40
+108,MC-DEC-0018,Maple Area Rug,2,15,23.99,12.38
+109,MC-DEC-0019,Northern Planter,2,39,88.99,44.27
+110,MC-DEC-0020,Birch Picture Frame,2,2,71.99,45.96
+111,MC-DEC-0021,Aurora Planter,2,15,34.99,20.18
+112,MC-DEC-0022,Laurentian Picture Frame,2,5,23.99,13.00
+113,MC-DEC-0023,Harbour Candle Set,2,38,12.99,7.56
+114,MC-DEC-0024,Harbour Vase,2,28,37.99,18.28
+115,MC-DEC-0025,Cedar Area Rug,2,31,142.99,79.14
+116,MC-DEC-0026,Granite Vase,2,29,57.99,28.78
+117,MC-DEC-0027,Laurentian Throw Pillow,2,27,36.99,17.74
+118,MC-DEC-0028,Birch Wall Mirror,2,31,58.99,32.39
+119,MC-DEC-0029,Northern Candle Set,2,1,23.99,11.23
+120,MC-DEC-0030,Coastal Planter,2,35,41.99,22.36
+121,MC-DEC-0031,Prairie Candle Set,2,30,49.99,23.99
+122,MC-DEC-0032,Coastal Candle Set,2,30,45.99,26.76
+123,MC-DEC-0033,Laurentian Candle Set,2,16,68.99,37.96
+124,MC-DEC-0034,Laurentian Area Rug,2,33,55.99,30.44
+125,MC-DEC-0035,Aurora Candle Set,2,16,64.99,40.88
+126,MC-DEC-0036,Harbour Area Rug,2,2,34.99,19.95
+127,MC-DEC-0037,Maple Wall Mirror,2,37,71.99,33.59
+128,MC-DEC-0038,Lakeside Wall Art,2,10,99.99,52.38
+129,MC-DEC-0039,Maple Throw Pillow,2,5,30.99,19.04
+130,MC-DEC-0040,Coastal Vase,2,25,31.99,18.63
+131,MC-DEC-0041,Aurora Wall Art,2,10,87.99,53.82
+132,MC-DEC-0042,Coastal Wall Art,2,35,43.99,28.38
+133,MC-DEC-0043,Coastal Picture Frame,2,18,89.99,41.80
+134,MC-DEC-0044,Cedar Throw Pillow,2,1,38.99,21.85
+135,MC-DEC-0045,Maple Planter,2,39,91.99,54.14
+136,MC-BED-0001,Cedar Duvet Cover,1,16,43.99,25.84
+137,MC-BED-0002,Granite Weighted Blanket,1,1,93.99,60.14
+138,MC-BED-0003,Harbour Duvet Cover,1,29,62.99,39.54
+139,MC-BED-0004,Northern Duvet Cover,1,7,80.99,46.42
+140,MC-BED-0005,Harbour Weighted Blanket,1,27,91.99,58.68
+141,MC-BED-0006,Coastal Pillow Pair,1,30,43.99,22.45
+142,MC-BED-0007,Birch Duvet Cover,1,34,45.99,27.99
+143,MC-BED-0008,Muskoka Mattress Topper,1,29,117.99,69.57
+144,MC-BED-0009,Northern Quilt,1,13,74.99,42.83
+145,MC-BED-0010,Birch Pillow Pair,1,30,29.99,16.99
+146,MC-BED-0011,Aurora Pillow Pair,1,34,134.99,87.70
+147,MC-BED-0012,Cedar Quilt,1,13,106.99,67.15
+148,MC-BED-0013,Lakeside Mattress Topper,1,5,68.99,32.94
+149,MC-BED-0014,Prairie Weighted Blanket,1,36,52.99,34.43
+150,MC-BED-0015,Prairie Mattress Topper,1,6,137.99,75.67
+151,MC-BED-0016,Aurora Quilt,1,24,110.99,61.28
+152,MC-BED-0017,Lakeside Sheet Set,1,10,277.99,162.17
+153,MC-BED-0018,Laurentian Mattress Topper,1,6,114.99,64.82
+154,MC-BED-0019,Prairie Pillow Pair,1,32,112.99,55.80
+155,MC-BED-0020,Granite Sheet Set,1,6,87.99,42.39
+156,MC-BED-0021,Birch Quilt,1,27,136.99,81.91
+157,MC-BED-0022,Lakeside Weighted Blanket,1,28,125.99,73.77
+158,MC-BED-0023,Coastal Mattress Topper,1,3,166.99,100.45
+159,MC-BED-0024,Coastal Sheet Set,1,7,74.99,41.55
+160,MC-BED-0025,Harbour Quilt,1,32,77.99,40.04
+161,MC-BED-0026,Birch Mattress Topper,1,21,76.99,46.53
+162,MC-BED-0027,Granite Mattress Topper,1,5,135.99,79.40
+163,MC-BED-0028,Birch Weighted Blanket,1,40,185.99,86.29
+164,MC-BED-0029,Granite Pillow Pair,1,11,76.99,49.30
+165,MC-BED-0030,Aurora Sheet Set,1,1,77.99,43.51
+166,MC-BED-0031,Coastal Weighted Blanket,1,37,108.99,55.33
+167,MC-BED-0032,Maple Duvet Cover,1,1,84.99,52.69
+168,MC-BED-0033,Laurentian Sheet Set,1,23,145.99,93.51
+169,MC-BED-0034,Muskoka Sheet Set,1,40,33.99,21.15
+170,MC-BED-0035,Birch Sheet Set,1,24,64.99,30.30
+171,MC-BED-0036,Cedar Weighted Blanket,1,24,66.99,43.42
+172,MC-BED-0037,Granite Duvet Cover,1,16,32.99,20.20
+173,MC-BED-0038,Harbour Mattress Topper,1,6,61.99,39.91
+174,MC-BED-0039,Laurentian Weighted Blanket,1,23,62.99,39.55
+175,MC-BED-0040,Maple Mattress Topper,1,36,86.99,45.75
+176,MC-LIG-0001,Lakeside Desk Lamp,5,17,169.99,104.96
+177,MC-LIG-0002,Cedar Pendant Light,5,3,52.99,27.19
+178,MC-LIG-0003,Coastal Pendant Light,5,18,33.99,19.79
+179,MC-LIG-0004,Prairie Floor Lamp,5,8,38.99,17.90
+180,MC-LIG-0005,Muskoka Table Lamp,5,10,89.99,54.11
+181,MC-LIG-0006,Prairie Desk Lamp,5,36,89.99,56.71
+182,MC-LIG-0007,Harbour Floor Lamp,5,29,83.99,41.94
+183,MC-LIG-0008,Lakeside Table Lamp,5,6,153.99,72.96
+184,MC-LIG-0009,Granite Table Lamp,5,35,26.99,16.04
+185,MC-LIG-0010,Prairie Wall Sconce,5,23,105.99,64.61
+186,MC-LIG-0011,Cedar Floor Lamp,5,35,179.99,110.31
+187,MC-LIG-0012,Muskoka Pendant Light,5,30,53.99,29.46
+188,MC-LIG-0013,Northern Desk Lamp,5,14,74.99,41.72
+189,MC-LIG-0014,Prairie String Lights,5,22,62.99,37.68
+190,MC-LIG-0015,Coastal Desk Lamp,5,22,59.99,38.45
+191,MC-LIG-0016,Maple Table Lamp,5,29,76.99,42.63
+192,MC-LIG-0017,Maple Floor Lamp,5,10,168.99,77.42
+193,MC-LIG-0018,Harbour Pendant Light,5,14,202.99,105.45
+194,MC-LIG-0019,Northern Wall Sconce,5,10,76.99,42.41
+195,MC-LIG-0020,Cedar Desk Lamp,5,12,209.99,131.84
+196,MC-LIG-0021,Muskoka String Lights,5,7,89.99,53.95
+197,MC-LIG-0022,Aurora Desk Lamp,5,2,195.99,115.84
+198,MC-LIG-0023,Coastal Wall Sconce,5,38,84.99,42.24
+199,MC-LIG-0024,Harbour String Lights,5,3,93.99,44.61
+200,MC-LIG-0025,Birch Wall Sconce,5,36,104.99,49.31
+201,MC-LIG-0026,Laurentian String Lights,5,1,371.99,168.54
+202,MC-LIG-0027,Lakeside Wall Sconce,5,32,130.99,59.41
+203,MC-LIG-0028,Granite String Lights,5,14,64.99,29.86
+204,MC-LIG-0029,Granite Desk Lamp,5,21,137.99,87.71
+205,MC-LIG-0030,Northern String Lights,5,12,75.99,47.30
+206,MC-LIG-0031,Birch String Lights,5,20,70.99,41.82
+207,MC-LIG-0032,Aurora Table Lamp,5,19,133.99,72.28
+208,MC-LIG-0033,Granite Floor Lamp,5,22,89.99,56.75
+209,MC-LIG-0034,Harbour Desk Lamp,5,16,100.99,48.56
+210,MC-LIG-0035,Prairie Pendant Light,5,22,89.99,47.39
+211,MC-OUT-0001,Muskoka Bistro Set,6,8,204.99,106.07
+212,MC-OUT-0002,Granite Fire Pit,6,38,136.99,88.50
+213,MC-OUT-0003,Birch Planter Box,6,7,118.99,69.57
+214,MC-OUT-0004,Granite Patio Chair,6,2,128.99,78.74
+215,MC-OUT-0005,Cedar Hammock,6,17,148.99,73.66
+216,MC-OUT-0006,Laurentian Outdoor Rug,6,17,177.99,85.06
+217,MC-OUT-0007,Northern Planter Box,6,25,85.99,51.65
+218,MC-OUT-0008,Harbour Bistro Set,6,36,83.99,43.37
+219,MC-OUT-0009,Aurora Outdoor Rug,6,38,221.99,138.55
+220,MC-OUT-0010,Maple Hammock,6,12,111.99,66.63
+221,MC-OUT-0011,Prairie Hammock,6,40,70.99,44.17
+222,MC-OUT-0012,Harbour Planter Box,6,26,164.99,97.89
+223,MC-OUT-0013,Harbour Fire Pit,6,3,165.99,85.49
+224,MC-OUT-0014,Prairie Planter Box,6,38,67.99,31.81
+225,MC-OUT-0015,Muskoka BBQ Tool Set,6,6,149.99,91.42
+226,MC-OUT-0016,Northern BBQ Tool Set,6,24,187.99,101.81
+227,MC-OUT-0017,Aurora Hammock,6,32,159.99,81.55
+228,MC-OUT-0018,Birch Outdoor Rug,6,10,178.99,82.23
+229,MC-OUT-0019,Muskoka Fire Pit,6,11,71.99,38.01
+230,MC-OUT-0020,Granite Outdoor Rug,6,20,156.99,94.03
+231,MC-OUT-0021,Cedar Patio Chair,6,36,117.99,61.93
+232,MC-OUT-0022,Laurentian Patio Chair,6,9,108.99,63.86
+233,MC-OUT-0023,Harbour Hammock,6,27,199.99,90.95
+234,MC-OUT-0024,Prairie Fire Pit,6,19,262.99,149.92
+235,MC-OUT-0025,Muskoka Outdoor Rug,6,5,302.99,155.41
+236,MC-OUT-0026,Granite Bistro Set,6,29,243.99,157.46
+237,MC-OUT-0027,Prairie Bistro Set,6,34,127.99,72.95
+238,MC-OUT-0028,Coastal Bistro Set,6,24,157.99,75.04
+239,MC-OUT-0029,Laurentian Bistro Set,6,8,190.99,100.83
+240,MC-OUT-0030,Lakeside Patio Chair,6,7,142.99,80.25
+241,MC-OUT-0031,Coastal Hammock,6,17,142.99,66.18
+242,MC-OUT-0032,Muskoka Patio Chair,6,21,195.99,93.92
+243,MC-OUT-0033,Maple BBQ Tool Set,6,23,130.99,76.70
+244,MC-OUT-0034,Granite Hammock,6,10,96.99,52.48
+245,MC-OUT-0035,Lakeside Planter Box,6,21,111.99,61.82
+246,MC-OUT-0036,Lakeside Fire Pit,6,12,179.99,94.24
+247,MC-OUT-0037,Laurentian Planter Box,6,28,134.99,78.72
+248,MC-OUT-0038,Granite BBQ Tool Set,6,32,156.99,94.38
+249,MC-OUT-0039,Northern Patio Chair,6,27,182.99,85.54
+250,MC-OUT-0040,Birch Patio Chair,6,1,113.99,53.03

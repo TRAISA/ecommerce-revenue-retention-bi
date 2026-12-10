@@ -10,9 +10,7 @@ import pytest
 
 from retention_bi.config import db_settings
 from retention_bi.pipeline import build_warehouse
-from tests.helpers import SAMPLE_DIR
-
-TEST_DB = "maplecart_test"
+from tests.helpers import SAMPLE_DIR, TEST_DB
 
 
 def _server_reachable() -> bool:
