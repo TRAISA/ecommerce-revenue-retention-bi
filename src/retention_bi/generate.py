@@ -617,7 +617,10 @@ def generate(seed: int = 42, scale: float = 1.0) -> dict[str, pd.DataFrame]:
 
 
 def write_csvs(tables: dict[str, pd.DataFrame], out_dir: Path) -> None:
-    """Write each table to <out_dir>/<name>.csv with dates as ISO strings and money to 2 dp."""
+    """Write each table to <out_dir>/<name>.csv with dates as ISO strings and money to 2 dp.
+
+    Line endings are always LF, so the files are byte-identical on Windows, macOS and Linux.
+    """
     out_dir.mkdir(parents=True, exist_ok=True)
     for name, df in tables.items():
         df.to_csv(
@@ -625,6 +628,7 @@ def write_csvs(tables: dict[str, pd.DataFrame], out_dir: Path) -> None:
             index=False,
             float_format="%.2f",
             date_format="%Y-%m-%d %H:%M:%S",
+            lineterminator="\n",
         )
 
 
