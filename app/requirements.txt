@@ -1,0 +1,5 @@
+# Dependencies for hosting the dashboard on Streamlit Community Cloud.
+# The app only reads committed CSV files, so it needs no database.
+pandas>=2.2
+plotly>=5.24
+streamlit>=1.40
