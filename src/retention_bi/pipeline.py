@@ -36,7 +36,8 @@ def build_warehouse(conninfo: str | None, source: Path, verbose: bool = False) -
         for step in sql_steps():
             t0 = time.perf_counter()
             run_sql_file(conn, step)
-            log(f"  {step.parent.name}/{step.name:<34} {time.perf_counter() - t0:5.2f}s")
+            label = f"{step.parent.name}/{step.name}"
+            log(f"  {label:<46} {time.perf_counter() - t0:5.2f}s")
         log(f"built in {time.perf_counter() - started:.1f}s")
     return counts
 
