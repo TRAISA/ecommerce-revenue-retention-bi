@@ -23,7 +23,7 @@ Notes for Raisa. Keep it to about two minutes, and lead with the business questi
   customer against $207 for a one-time buyer. Late deliveries average 2.75 stars against 4.16
   on time, and remote regions wait three times longer. Lighting is returned four times as often
   as anything else. Each finding points to an action: invest in retention, renegotiate remote
-  shipping, check Lighting quality. 54 automated tests, including reconciliation to the cent, run
+  shipping, check Lighting quality. 63 automated tests, including reconciliation to the cent, run
   in CI on every push.
 
 - **What I'd improve.** Move the SQL transforms to dbt for lineage and documentation. Add

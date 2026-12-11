@@ -3,7 +3,7 @@
 
 PY = uv run python -m retention_bi
 
-.PHONY: help setup data sample run export test lint format dashboard down clean
+.PHONY: help setup data sample run export report test lint format dashboard down clean
 
 help:
 	@echo setup     - install Python dependencies and start PostgreSQL in Docker
@@ -11,6 +11,7 @@ help:
 	@echo sample    - regenerate the small committed sample in data/sample
 	@echo run       - generate data, load it, and build the warehouse
 	@echo export    - export the star schema and KPI tables to CSV for Power BI and Streamlit
+	@echo report    - build the public case study: site/index.html and its PDF (needs Chrome or Edge)
 	@echo test      - run tests, including data-quality checks against the database
 	@echo lint      - check code style with ruff
 	@echo dashboard - start the Streamlit dashboard
@@ -32,6 +33,9 @@ run: data
 
 export:
 	$(PY).export
+
+report:
+	$(PY).report
 
 test:
 	uv run pytest
