@@ -1,4 +1,4 @@
-# Streamlit settings for local runs and Streamlit Community Cloud.
+# Streamlit settings for the local dashboard (make dashboard).
 [client]
 toolbarMode = "viewer"  # hide developer-only menu items such as Deploy
 

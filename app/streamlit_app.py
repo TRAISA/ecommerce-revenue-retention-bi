@@ -15,8 +15,8 @@ from pathlib import Path
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
-# Lets the app run from a plain checkout (for example on Streamlit Community Cloud) without
-# installing the package first. charts.py only needs pandas and plotly.
+# Lets the app run from a plain checkout without installing the package first.
+# charts.py only needs pandas and plotly.
 sys.path.insert(0, str(ROOT / "src"))
 
 from retention_bi import charts  # noqa: E402

@@ -130,7 +130,7 @@ The dashboard alone needs no database: `uv sync --all-groups && uv run streamlit
 │   ├── ddl/            staging tables
 │   ├── transforms/     staging → star schema, run in file order
 │   └── analysis/       KPI views
-├── app/                Streamlit dashboard (+ requirements.txt for Streamlit Cloud)
+├── app/                Streamlit dashboard (runs locally: make dashboard)
 ├── site/               public case study: static web page + PDF (deployable as-is)
 ├── dashboards/         DAX measures, Power BI build guide, theme, exported CSVs
 ├── data/sample/        small committed sample (scale 0.2) used by CI
