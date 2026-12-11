@@ -10,6 +10,7 @@ build/
 
 # Local settings
 .env
+.vercel/
 .streamlit/secrets.toml
 
 # Full generated dataset (a small sample is committed in data/sample/)
