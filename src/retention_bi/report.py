@@ -99,7 +99,7 @@ def _figures(k: charts.Kpis, h: charts.Headline, for_print: bool) -> dict[str, F
 # them to fit the screen. Not used for the PDF, which has a fixed page width.
 MOBILE_JS = """<script>
 window.addEventListener("load", function () {
-  var maxChars = Math.max(24, Math.floor(window.innerWidth / 9.5));
+  var maxChars = Math.max(24, Math.floor(window.innerWidth / 12));
   if (window.innerWidth >= 760) return;
   document.querySelectorAll(".js-plotly-plot").forEach(function (div) {
     var title = (div.layout && div.layout.title && div.layout.title.text) || "";
